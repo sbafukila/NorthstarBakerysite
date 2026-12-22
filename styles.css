@@ -36,3 +36,8 @@ fieldset {
 img {
     max-width: 100%;
     height: auto;}
+
+    .error-message {
+    color: red;
+    font-size: 0.9rem;
+}

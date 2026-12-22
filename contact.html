@@ -27,11 +27,12 @@
         </nav>
    </header>
    <main>
-    <form>
+    <form id="contact-form">
         <fieldset>
         <legend>Contact North Star Bakery</legend>
         <label for="name">Name</label>
         <input type="text" id="name" name="name" required>
+        <p id="name-error" class="error-message"></p>
         <label for="email">email</label>
         <input type="email" id="email" name="email" required>
         <label for="pickup-date">Pickup Date</label>
@@ -48,13 +49,14 @@
         <textarea id="allergy-notes" name="allergy-notes"></textarea>
         <label for="message">Message</label>
         <textarea name="message" id="message" required></textarea>
+        <p id="message-error" class="error-message"></p>
         <button type="submit">Submit</button>
         </fieldset>
     </form>
-
-   </main>
+     </main>
    <footer>
         <p>© 2026 North Star Bakery. All rights reserved.</p>
-    </footer> 
-</body>
+    </footer>
+     <script src="contact.js"></script> 
+     </body>
 </html>

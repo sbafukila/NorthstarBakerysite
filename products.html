@@ -31,21 +31,39 @@
             <caption>Product Price List</caption>
             <tr>
                 <th>Product</th>
-                <th>Pice</th>
+                <th>Price</th>
+                <th>Favorites</th>
             </tr>
             <tr>
                 <td>Sourdough Loaf</td>
                 <td>$5</td>
+                <td>
+                    <button type="button" class="favorite-btn">
+                    Add to Favorites
+                    </button>
+                </td>
             </tr>
             <tr>
                 <td>Croissant</td>
                 <td>$4</td>
+                <td>
+                    <button type="button" class="favorite-btn">
+                    Add to Favorites
+                    </button>
+                </td>
             </tr>
             <tr>
                 <td>Baguette</td>
                 <td>$3</td>
+                <td>
+                    <button type="button" class="favorite-btn">
+                    Add to Favorites
+                    </button>
+                </td>
             </tr>
         </table>
+        <h2>My Favorites</h2>
+                <ul id="favorites-list"></ul>
         <section>
         <h2>Breads</h2>
         <ul>
@@ -98,15 +116,13 @@
             </ul>
         </section>
         <figure>
-            <picture>
-                <source media="(max-width: 600px)">
             <img src="images/bakery-signature-loaf_c.png" alt="Signature Loaf">
-            </picture>
              <figcaption>North Star Bakery's Signature Loaf</figcaption>
         </figure>
     </main>
     <footer>
         <p>© 2026 North Star Bakery. All rights reserved.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
