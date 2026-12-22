@@ -20,6 +20,10 @@ localStorage.setItem("favorites", JSON.stringify(favorites));
 });
 
 function displayFavorites() {
+    if (!favoritesList) {
+        return;
+    }
+
     favoritesList.innerHTML = "";
 
     favorites.forEach(function(product) {
